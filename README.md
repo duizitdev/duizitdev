@@ -1,32 +1,39 @@
-# Hey, I'm Julcyr 👋
+# Julcyr Duizit
 
-**IT Support & Networks · Software Development Student · Exploring Backend, DevOps & Automation**
+**Suporte técnico e infraestrutura de TI | Estudos em automação e IA aplicada**  
+Resende, RJ, Brasil
 
-I work in IT support and computer networks, solving practical problems and keeping systems running. I'm studying **Systems Analysis and Development** and expanding my skills in software engineering.
+## Sobre mim
 
-I value straightforward solutions, reliable systems, continuous learning, and getting things done.
+Trabalho com suporte técnico e redes desde 2019. Hoje atuo pela Chip Tecnologia, alocado na INB, atendendo usuários presencialmente e por acesso remoto. Meu trabalho inclui diagnosticar falhas, acompanhar chamados e documentar as soluções.
 
-## 🔧 My background
+Curso Análise e Desenvolvimento de Sistemas e estudo automação de rotinas de TI e inteligência artificial aplicada.
 
-- **IT support:** troubleshooting, user support, and everyday technical operations.
-- **Networks & infrastructure:** understanding connectivity, systems, and how they fit together.
-- **Hands-on problem solving:** finding causes, documenting fixes, and improving processes.
+## Experiência prática e ferramentas
 
-## 📚 What I'm learning
+| Área | O que faço |
+| --- | --- |
+| Suporte ao usuário | Diagnóstico de incidentes, gestão de chamados em ITSM, acompanhamento de SLA e documentação |
+| Windows e equipamentos | Instalação, deploy, atualizações e drivers. Manutenção de desktops, notebooks, impressoras e periféricos |
+| Contas e produtividade | Desbloqueio e redefinição de senha no Active Directory. Suporte a Microsoft 365, Outlook e Exchange |
+| Redes | Diagnóstico de conectividade LAN e Wi-Fi, cabeamento, switches e UniFi. Experiência anterior com MikroTik e Ubiquiti em telecom |
 
-- **Backend development:** applications, APIs, and maintainable code.
-- **Automation:** scripts and workflows that reduce repetitive work.
-- **DevOps:** development practices, tooling, and reliable delivery.
-- **Software engineering:** moving from theory to useful projects.
+## Estudos
 
-## 🚀 Projects
+- **Automação e IA aplicada:** PowerShell, integração de APIs e fluxos com agentes de IA.
+- **Desenvolvimento web:** React, TypeScript e Supabase/PostgreSQL. Backend, DevOps e cloud fazem parte da minha trilha de estudos.
 
-I'm building and studying privately for now. I'll publish projects here when they're ready to share.
+## Trajetória
 
-## 🤝 Let's connect
+- **Chip Tecnologia — Técnico de Informática Help Desk**, alocado na INB · dez/2022–atual.
+- **Flix Telecom — Suporte Técnico / Técnico de Rede Remoto** · fev/2019–jun/2022.
 
-I'm always interested in exchanging ideas about backend development, infrastructure, automation, and practical technology.
+**Formação:** Análise e Desenvolvimento de Sistemas na Faculdade Descomplica, em andamento, e Técnico em Informática pelo SENAC Resende.
 
----
+## Contato
 
-*Build. Learn. Improve. Repeat.*
+[LinkedIn — Julcyr Duizit](https://www.linkedin.com/in/julcyr-duizit/)
+
+## English summary
+
+IT support technician based in Resende, Brazil. I work for Chip Tecnologia, supporting corporate users at INB. I'm studying Systems Analysis and Development, with a focus on IT automation and applied AI.
